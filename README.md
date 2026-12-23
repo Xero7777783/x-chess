@@ -2,7 +2,7 @@
 
 Minimalist pitch-black chess game & autonomous tactical engine built for the browser.
 
-**Live Play:** [xero7777783.github.io/x-chess](https://github.io)
+**Live Play:** [xero7777783.github.io/x-chess]
 
 ## Features
 - **Zero-Cost Client-Side Engine:** Runs entirely in the browser with no backend or API dependencies.
